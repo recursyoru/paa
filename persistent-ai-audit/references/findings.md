@@ -1,6 +1,6 @@
 # Findings and records
 
-Keep a compact ledger in the conversation or an authorized project record. For each material decision record the claim, criterion and source, scope, revision or run, observation time, reproducible check, expected and observed effects, evidence references, contrary evidence, verdict, concise rationale and next check. State coverage gaps. A new reviewer must be able to continue without the previous conversation or private reasoning. Redact credentials, private identifiers and payloads. Never publish raw logs.
+Keep a compact ledger in an authorized project record when available. If only the conversation is available, disclose that continuity depends on preserving the record. Include a self-contained, copyable handoff in each material update and at closure or interruption. Include the last reviewed revision and event, open IDs, evidence locations, coverage gaps and next checks. Do not assume the next session can read this one. For each material decision record the claim, criterion and source, scope, revision or run, observation time, reproducible check, expected and observed effects, evidence references, contrary evidence, verdict, concise rationale and next check. State coverage gaps. A new reviewer must be able to continue without the previous conversation or private reasoning. Redact credentials, private identifiers and payloads. Never publish raw logs.
 
 ## Assess and communicate
 

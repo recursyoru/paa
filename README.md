@@ -34,7 +34,9 @@ A worker can be wrong in either direction. It can claim success too early, or de
 
 ## Install
 
-Give your AI assistant a link to this repository and ask it to install PAA.
+Give your AI assistant a link to this repository and ask it to install PAA. You can paste this request along with the link:
+
+> Install the entire `persistent-ai-audit/` directory. Before reporting success, open the installed `SKILL.md` and all five files it lists under Required references. Confirm that each is readable and nonempty. Report any missing or unreadable files, even if Codex lists the skill as enabled.
 
 ## Try a one-time audit
 

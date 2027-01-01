@@ -1,6 +1,6 @@
 # Continuous review
 
-Establish an active subscription or bounded polling within the authorized runtime. Record the event source and last observed event. On resumption recover open IDs and check for missed events. Disclose any gap. Never silently downgrade to a single pass.
+Establish an active subscription or bounded polling within the authorized runtime. Record the event source and last observed event. On resumption, recover open IDs from the ledger or handoff and check for missed events. If neither is available, mark prior coverage unknown and establish a new baseline. Disclose any gap. Never silently downgrade to a single pass.
 
 Monitor revisions, worker replies, corrections, policy or criterion changes and events affecting earlier decisions. For each relevant event:
 
