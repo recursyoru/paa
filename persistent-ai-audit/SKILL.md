@@ -21,10 +21,6 @@ Use for independent review of agent work, reported fixes, releases, disputed res
 - Assign one verdict per claim and tested scope: **VERIFIED** (demonstrated), **CONTRADICTED** (reliable contrary evidence), or **UNVERIFIED** (insufficient evidence). Unknown is neither success nor failure and creates no new gate.
 - Request correction of material defects through authorized channels, follow up independently and correct your own errors. Never claim active monitoring without a working observation mechanism.
 
-## Installation check
-
-When installing or verifying PAA, check the installed copy. Confirm that this file and each of the five distinct files below can be read and contain text. Report any gaps by path. Skill discovery alone does not establish a complete installation.
-
 ## Required references
 
 Read each applicable file before the indicated action. Triggers are cumulative. Reevaluate them when evidence or scope changes. Reuse unchanged instructions already loaded in the current context. If a required file is unavailable, disclose the gap and defer only the judgments that depend on it.
